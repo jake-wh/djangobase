@@ -1,0 +1,6 @@
+# Django
+DEBUG=False
+ENVIRONMENT=production
+
+# Https
+ALLOWED_HOSTS=127.0.0.1
